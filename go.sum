@@ -1,7 +1,7 @@
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
 github.com/beorn7/perks v1.0.1/go.mod h1:G2ZrVWU2WbWT9wwq4/hrbKbnv/1ERSJQ0ibhJ6rlkpw=
-github.com/bsv-blockchain/go-sdk v1.7.8 h1:iRA9hPXIRxlSD4eTdAwgEZ7DONFMJQRJXsjuY4r62+Y=
-github.com/bsv-blockchain/go-sdk v1.7.8/go.mod h1:amCXCLXrvTHVVMGNKKmCx6xa2NA2aa39RyhQylj8Jko=
+github.com/bsv-blockchain/go-sdk v1.7.9 h1:WD2ifFpgUc75AaV0VfzdV9S227dCsIwoEynYLf+Fw0w=
+github.com/bsv-blockchain/go-sdk v1.7.9/go.mod h1:Rptxx2R6x0ialh11BdoD2Y7jAdS85GsaWh/DxkeY0co=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
 github.com/cespare/xxhash/v2 v2.3.0/go.mod h1:VGX0DQ3Q6kWi7AoAeZDth3/j3BFtOZR5XLFGgcrjCOs=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
@@ -23,10 +23,10 @@ github.com/kylelemons/godebug v1.1.0 h1:RPNrshWIDI6G2gRW9EHilWtl7Z6Sb1BR0xunSBf0
 github.com/kylelemons/godebug v1.1.0/go.mod h1:9/0rRGxNHcop5bhtWyNeEfOS8JIWk580+fNqagV/RAw=
 github.com/lightwebinc/shard-common v0.27.3 h1:f7Ya1X3fj+sO2OKOVCwDUjDDy7o9atHelA3l41NDLGE=
 github.com/lightwebinc/shard-common v0.27.3/go.mod h1:OVCKu7VRtlhDOTb5n/FkDf15xkovglBGLF0quWTjt9U=
-github.com/lightwebinc/teranode-bridge v0.13.4 h1:UvnL0EpNfnnwELTiJ0x/gSpqPtgE/SMB+oXG76+opMI=
-github.com/lightwebinc/teranode-bridge v0.13.4/go.mod h1:f7KGynq4rnV8sVhogGFBMcaiRZXr8hLDj8QC5WSQ49s=
-github.com/mrz1836/go-whatsonchain v1.3.1 h1:XPk44Du+MmhxpqEyvVrenIraD+HvT72OuD+GDv1r8F0=
-github.com/mrz1836/go-whatsonchain v1.3.1/go.mod h1:SAMQltVzWjjBSSIM9KBoLRTFuv9fIrejyEUK95qPDZI=
+github.com/lightwebinc/teranode-bridge v0.13.5 h1:fAVWetWmg98a51SAXeSy4IE/6INtHv0jdtA2ToZ8kMc=
+github.com/lightwebinc/teranode-bridge v0.13.5/go.mod h1:f7KGynq4rnV8sVhogGFBMcaiRZXr8hLDj8QC5WSQ49s=
+github.com/mrz1836/go-whatsonchain v1.4.0 h1:dUIQB8F8gwim8fUjdjdq6eSJ/ii0XAFVG32KEEyIUMc=
+github.com/mrz1836/go-whatsonchain v1.4.0/go.mod h1:SAMQltVzWjjBSSIM9KBoLRTFuv9fIrejyEUK95qPDZI=
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 h1:C3w9PqII01/Oq1c1nUAm88MOHcQC9l5mIlSMApZMrHA=
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822/go.mod h1:+n7T8mK8HuQTcFwEeznm/DIxMOiR9yIdICNftLE1DvQ=
 github.com/pierrec/lz4/v4 v4.1.33 h1:GjG1TJ1V4IzKP8L96muuuDNpTwd7D+l2ccXrjAbe014=

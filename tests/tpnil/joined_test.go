@@ -56,6 +56,10 @@ type profile struct {
 		DatahubURLs      []string `json:"datahubURLs"`
 		ConfigSHA256     string   `json:"configSha256"`
 		P2PClientRunning bool     `json:"p2pClientRunning"`
+		// WatchdogEnabled records Broadcaster's watchdog, which has Merkle
+		// Service reprocess an unfinished block from the processor's own data
+		// source. A proof attributed to the fabric needs it recorded as off.
+		WatchdogEnabled *bool `json:"watchdogEnabled"`
 	} `json:"arcade"`
 	MerkleService struct {
 		BootstrapPeers string `json:"bootstrapPeers"`
@@ -207,12 +211,15 @@ func TestTPNIL_FabricJoinedPath(t *testing.T) {
 	if fabricProof && (p.MerkleService.DHTMode != "off" || p.MerkleService.MDNS || !strings.HasPrefix(p.MerkleService.BootstrapPeers, "/ip4/127.0.0.1/")) {
 		t.Fatalf("Merkle Service libp2p is not isolated: %+v", p.MerkleService)
 	}
+	if fabricProof && (p.Arcade.WatchdogEnabled == nil || *p.Arcade.WatchdogEnabled) {
+		t.Fatalf("the profile does not record Broadcaster's watchdog as off; with it on, a proof need not have come through the fabric: %+v", p.Arcade)
+	}
 	for _, k := range sortedKeys(p.Components) {
 		t.Logf("environment: %s %s", k, p.Components[k])
 	}
 	before := read(t, ctx, e)
 	if fabricProof {
-		t.Logf("MTS-01 fabric-only configuration: Broadcaster's sole datahub is the facade, discovery and its p2p client are off; Merkle Service libp2p has DHT and mDNS off and an unreachable bootstrap peer")
+		t.Logf("MTS-01 fabric-only configuration: Broadcaster's sole datahub is the facade, discovery, its p2p client and its watchdog are off; Merkle Service libp2p has DHT and mDNS off and an unreachable bootstrap peer")
 	} else {
 		t.Logf("MTS-01 fabric-only broadcast: Broadcaster's sole datahub is the facade, discovery and its p2p client are off; Merkle Service keeps its stock libp2p source because no lane is provisioned to its bridge")
 	}

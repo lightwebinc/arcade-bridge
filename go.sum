@@ -21,8 +21,8 @@ github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXl
 github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/kylelemons/godebug v1.1.0 h1:RPNrshWIDI6G2gRW9EHilWtl7Z6Sb1BR0xunSBf0SNc=
 github.com/kylelemons/godebug v1.1.0/go.mod h1:9/0rRGxNHcop5bhtWyNeEfOS8JIWk580+fNqagV/RAw=
-github.com/lightwebinc/shard-common v0.27.3 h1:f7Ya1X3fj+sO2OKOVCwDUjDDy7o9atHelA3l41NDLGE=
-github.com/lightwebinc/shard-common v0.27.3/go.mod h1:OVCKu7VRtlhDOTb5n/FkDf15xkovglBGLF0quWTjt9U=
+github.com/lightwebinc/shard-common v0.29.0 h1:GPQ5NTDBh1tJRk8m1zpykYcCM0fUrnPlirNxwRNLHjQ=
+github.com/lightwebinc/shard-common v0.29.0/go.mod h1:OVCKu7VRtlhDOTb5n/FkDf15xkovglBGLF0quWTjt9U=
 github.com/lightwebinc/teranode-bridge v0.13.5 h1:fAVWetWmg98a51SAXeSy4IE/6INtHv0jdtA2ToZ8kMc=
 github.com/lightwebinc/teranode-bridge v0.13.5/go.mod h1:f7KGynq4rnV8sVhogGFBMcaiRZXr8hLDj8QC5WSQ49s=
 github.com/mrz1836/go-whatsonchain v1.4.0 h1:dUIQB8F8gwim8fUjdjdq6eSJ/ii0XAFVG32KEEyIUMc=

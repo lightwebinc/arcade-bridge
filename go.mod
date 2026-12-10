@@ -4,7 +4,7 @@ go 1.26.2
 
 require (
 	github.com/bsv-blockchain/go-sdk v1.7.11
-	github.com/lightwebinc/shard-common v0.27.3
+	github.com/lightwebinc/shard-common v0.29.0
 	github.com/lightwebinc/teranode-bridge v0.13.5
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3

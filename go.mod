@@ -3,7 +3,7 @@ module github.com/lightwebinc/arcade-bridge
 go 1.26.2
 
 require (
-	github.com/bsv-blockchain/go-sdk v1.7.12
+	github.com/bsv-blockchain/go-sdk v1.7.13
 	github.com/lightwebinc/shard-common v0.29.1
 	github.com/lightwebinc/teranode-bridge v0.13.6
 	github.com/prometheus/client_golang v1.25.0
@@ -31,7 +31,7 @@ require (
 	go.opentelemetry.io/otel/log v1.47.0 // indirect
 	go.opentelemetry.io/otel/metric v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
-	golang.org/x/crypto v0.60.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )

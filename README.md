@@ -22,6 +22,8 @@ carries miner entitlements. The shared machinery (lane termination, the
 object cache, the retrieval plane, hash-order discipline, block wire
 conversion) is imported from teranode-bridge's public packages, never forked.
 
+![arcade-bridge sits between a delivery fabric and an unmodified Arcade and merkle-service stack: pushed subtrees and blocks come down, and each transaction goes up once.](docs/figures/arcade-bridge.svg)
+
 ## How it works
 
 ```text

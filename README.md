@@ -26,13 +26,6 @@ conversion) is imported from teranode-bridge's public packages, never forked.
 
 ## How it works
 
-```text
-  fabric ══push══▶ arcade-bridge
-      lanes ─▶ cache ─┬─▶ announce ──▶ merkle-service   (hash, dataHubUrl)
-                      └─▶ retrieval ◀─ fetch ── merkle-service
-      Arcade ─▶ POST /txs ─▶ facade ─▶ up-tunnel ─▶ fabric ─▶ every miner
-```
-
 - **Proof ingest.** Pushed subtrees and blocks are cached and announced to
   merkle-service with its own Kafka messages, `dataHubUrl` pointing at the
   bridge's retrieval plane, so the fetch never leaves the box and Arcade's
@@ -117,7 +110,7 @@ and the retrieval plane is listening. See the
 A Kubernetes Helm chart is published from a dedicated chart repository:
 
 - Repository: [`charts/arcade-bridge`](https://github.com/lightwebinc/charts/tree/main/charts/arcade-bridge)
-- OCI: `helm install bridge oci://ghcr.io/lightwebinc/charts/arcade-bridge --version 0.1.4`
+- OCI: `helm install bridge oci://ghcr.io/lightwebinc/charts/arcade-bridge --version 0.1.6`
 
 `config.advertise` and `config.kafka` are effectively required unless
 `config.mode=sink`; setting `config.edgeIngress` turns the facade on. See the

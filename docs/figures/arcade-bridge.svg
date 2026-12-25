@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <title id="t">arcade-bridge: an unmodified Arcade and merkle-service stack on a delivery fabric</title>
+  <desc id="d">The delivery fabric pushes subtrees and blocks to the bridge, which caches them, announces them to merkle-service and serves the fetches that follow from its own cache. Arcade posts its transactions to the bridge's facade, which sends one copy up the tunnel, and the fabric fans it out to every miner.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#9aa3b5"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#5b93f5"/>
+    </marker>
+    <style>
+      .box { fill: #14171e; stroke: #4a5366; stroke-width: 1.5; }
+      .node { fill: #0b1426; stroke: #5b93f5; stroke-width: 1.5; }
+      .key { fill: #2f6fde; }
+      .h { font-size: 15px; font-weight: 650; fill: #eef1f7; }
+      .s { font-size: 12.5px; fill: #b4bccb; }
+      .w { font-size: 15px; font-weight: 650; fill: #ffffff; }
+      .wb { font-size: 12px; font-weight: 500; fill: #ffffff; }
+      .lab { font-size: 12px; fill: #b4bccb; }
+      .line { stroke: #9aa3b5; stroke-width: 1.6; fill: none; }
+      .plane { stroke: #5b93f5; stroke-width: 2.4; fill: none; }
+    </style>
+  </defs>
+    <rect width="960" height="400" fill="#000000"/>
+
+  <!-- fabric -->
+  <rect class="box" x="24" y="60" width="160" height="276" rx="12"/>
+  <text class="h" x="40" y="92">Delivery fabric</text>
+  <text class="s" x="40" y="114">pushes subtrees and</text>
+  <text class="s" x="40" y="131">blocks down, fans</text>
+  <text class="s" x="40" y="148">each transaction</text>
+  <text class="s" x="40" y="165">out to every miner</text>
+
+  <!-- the bridge -->
+  <rect class="node" x="334" y="24" width="260" height="328" rx="14"/>
+  <text class="h" x="350" y="48">arcade-bridge</text>
+
+  <!-- lanes down, transactions up -->
+  <path class="plane" d="M184 97H346" marker-end="url(#b)"/>
+  <text class="lab" x="196" y="89">subtrees, blocks</text>
+  <path class="plane" d="M350 299H188" marker-end="url(#b)"/>
+  <text class="lab" x="196" y="291">transactions,</text>
+  <text class="lab" x="196" y="317">one copy</text>
+
+  <rect class="key" x="350" y="60" width="228" height="74" rx="9"/>
+  <text class="w" x="364" y="85">Feed</text>
+  <text class="wb" x="364" y="105">caches each pushed object,</text>
+  <text class="wb" x="364" y="121">then announces it</text>
+
+  <rect class="box" x="350" y="150" width="228" height="74" rx="9"/>
+  <text class="h" x="364" y="175">Retrieval plane</text>
+  <text class="s" x="364" y="195">answers the fetch from</text>
+  <text class="s" x="364" y="211">its cache, on the same box</text>
+
+  <rect class="key" x="350" y="262" width="228" height="74" rx="9"/>
+  <text class="w" x="364" y="287">Propagation facade</text>
+  <text class="wb" x="364" y="307">serves Arcade's POST /txs,</text>
+  <text class="wb" x="364" y="323">sends one copy up the tunnel</text>
+
+  <!-- merkle-service -->
+  <rect class="box" x="724" y="60" width="212" height="164" rx="12"/>
+  <text class="h" x="740" y="92">merkle-service</text>
+  <text class="s" x="740" y="114">unmodified: fetches each</text>
+  <text class="s" x="740" y="131">announced object, then</text>
+  <text class="s" x="740" y="148">calls back to Arcade</text>
+
+  <!-- Arcade -->
+  <rect class="box" x="724" y="262" width="212" height="74" rx="12"/>
+  <text class="h" x="740" y="291">Arcade v2</text>
+  <text class="s" x="740" y="312">unmodified broadcaster</text>
+
+  <path class="line" d="M578 97H720" marker-end="url(#a)"/>
+  <text class="lab" x="600" y="89">announce, by Kafka</text>
+  <path class="line" d="M724 187H582" marker-end="url(#a)"/>
+  <text class="lab" x="600" y="179">fetch</text>
+  <path class="line" d="M830 224V258" marker-end="url(#a)"/>
+  <path class="line" d="M724 299H582" marker-end="url(#a)"/>
+  <text class="lab" x="600" y="291">POST /txs</text>
+
+  <text class="lab" x="24" y="384">Arcade and merkle-service run unchanged. An Arcade operator is a delivery consumer, not a miner.</text>
+</svg>

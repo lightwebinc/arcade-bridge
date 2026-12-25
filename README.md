@@ -22,14 +22,9 @@ carries miner entitlements. The shared machinery (lane termination, the
 object cache, the retrieval plane, hash-order discipline, block wire
 conversion) is imported from teranode-bridge's public packages, never forked.
 
-## How it works
+![arcade-bridge sits between a delivery fabric and an unmodified Arcade and merkle-service stack: pushed subtrees and blocks come down, and each transaction goes up once.](docs/figures/arcade-bridge.svg)
 
-```text
-  fabric ══push══▶ arcade-bridge
-      lanes ─▶ cache ─┬─▶ announce ──▶ merkle-service   (hash, dataHubUrl)
-                      └─▶ retrieval ◀─ fetch ── merkle-service
-      Arcade ─▶ POST /txs ─▶ facade ─▶ up-tunnel ─▶ fabric ─▶ every miner
-```
+## How it works
 
 - **Proof ingest.** Pushed subtrees and blocks are cached and announced to
   merkle-service with its own Kafka messages, `dataHubUrl` pointing at the
@@ -115,7 +110,7 @@ and the retrieval plane is listening. See the
 A Kubernetes Helm chart is published from a dedicated chart repository:
 
 - Repository: [`charts/arcade-bridge`](https://github.com/lightwebinc/charts/tree/main/charts/arcade-bridge)
-- OCI: `helm install bridge oci://ghcr.io/lightwebinc/charts/arcade-bridge --version 0.1.4`
+- OCI: `helm install bridge oci://ghcr.io/lightwebinc/charts/arcade-bridge --version 0.1.6`
 
 `config.advertise` and `config.kafka` are effectively required unless
 `config.mode=sink`; setting `config.edgeIngress` turns the facade on. See the

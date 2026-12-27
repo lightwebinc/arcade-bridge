@@ -1,8 +1,8 @@
 # Architecture
 
 `arcade-bridge` sits on the landing machine between a multicast delivery
-fabric and an unmodified Arcade v2 + merkle-service deployment. It has two
-independent halves:
+fabric and an unmodified BSV Broadcaster (Arcade v2) + merkle-service
+deployment. It has two independent halves:
 
 - **Feed** (fabric to stack): terminate the subtree and block delivery lanes,
   cache the objects, announce them to merkle-service, and serve the resulting

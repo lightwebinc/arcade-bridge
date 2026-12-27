@@ -9,7 +9,7 @@ how a bridge runs.
 | Mode | What runs |
 | --- | --- |
 | `-mode all` (default) | lanes, cache, retrieval plane, merkle-service announce; plus the facade when `-edge-ingress` is set |
-| `-mode sink` | lanes, cache, retrieval plane only: receive, parse, count, serve. No Kafka, no facade. Use for lane burn-in before the Arcade stack attaches |
+| `-mode sink` | lanes, cache, retrieval plane only: receive, parse, count, serve. No Kafka, no facade. Use for lane burn-in before the BSV Broadcaster (Arcade) stack attaches |
 
 `-mode all` requires `-advertise` and `-kafka` and exits without them.
 
